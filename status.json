@@ -1,34 +1,34 @@
 {
  "v": 1,
- "updated": "2026-12-10T01:54:38+07:00",
+ "updated": "2026-12-10T01:55:50+07:00",
  "tasks": [
   {
    "code": "ANA-001",
    "role": "dieu-phoi",
-   "stage": 1,
-   "upd": "2026-12-10T01:54:38+07:00",
-   "note": "Đang lập kế hoạch 30 ngày cho kênh Tịch An"
+   "stage": 2,
+   "upd": "2026-12-10T01:55:50+07:00",
+   "note": "Có bản nháp, chờ Koy xem"
   },
   {
    "code": "RES-001",
    "role": "trinh-sat",
-   "stage": 1,
-   "upd": "2026-12-10T01:54:38+07:00",
-   "note": "Đang làm lại cho nhóm nữ, đồ bếp và gia dụng"
+   "stage": 2,
+   "upd": "2026-12-10T01:55:50+07:00",
+   "note": "Có bản nháp, chờ Koy xem"
   },
   {
    "code": "CON-001",
    "role": "bien-kich",
-   "stage": 1,
-   "upd": "2026-12-10T01:54:38+07:00",
-   "note": "Đang viết hai dàn ý podcast Tịch An"
+   "stage": 2,
+   "upd": "2026-12-10T01:55:50+07:00",
+   "note": "Có bản nháp, chờ Koy xem"
   },
   {
    "code": "QC-001",
    "role": "kiem-duyet",
-   "stage": 1,
-   "upd": "2026-12-10T01:54:38+07:00",
-   "note": "Đang lập checklist luật từ nguồn chính thức"
+   "stage": 2,
+   "upd": "2026-12-10T01:55:50+07:00",
+   "note": "Có bản nháp, chờ Koy xem"
   }
  ]
 }
