@@ -1,0 +1,5 @@
+{"v":1,"updated":"2026-12-09T19:10:00+07:00","tasks":[
+{"code":"ANA-001","role":"dieu-phoi","stage":0,"upd":"2026-12-09T19:10:00+07:00","note":"Chưa nhận việc"},
+{"code":"RES-001","role":"trinh-sat","stage":1,"upd":"2026-12-09T19:10:00+07:00","note":"Minh bắt đầu tra nguồn"},
+{"code":"CON-001","role":"bien-kich","stage":0,"upd":"2026-12-09T19:10:00+07:00","note":"Chưa nhận việc"},
+{"code":"QC-001","role":"kiem-duyet","stage":0,"upd":"2026-12-09T19:10:00+07:00","note":"Chưa nhận việc"}]}
